@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/UCSC/2025B3ClassProjects/UCSC2025B3Day02">
+        <classes>
+            <class name="com.ucsc.automation.basictestngannotations.DependsOnExampleTest">
+                <methods>
+                    <include name="login"/>
+                    <exclude name="doTransaction"/>
+                </methods>
+            </class>
+            <class name="com.ucsc.automation.basictestngannotations.TestNGAnnotationOrderTest" />
+        </classes>
+    </test>
+</suite>
